@@ -4,6 +4,8 @@
 
 Detects network attacks on the NSL-KDD benchmark with two models: a classifier for attacks it has seen, and an anomaly detector that only knows normal traffic. The question behind it: what happens when an attack appears that was not in the training data?
 
+![network-intrusion-ml running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
