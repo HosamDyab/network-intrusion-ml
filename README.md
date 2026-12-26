@@ -1,3 +1,5 @@
+![network-intrusion-ml, by Hosam Dyab](docs/banner.webp)
+
 # network-intrusion-ml
 
 [![CI](https://github.com/HosamDyab/network-intrusion-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/network-intrusion-ml/actions/workflows/ci.yml)
@@ -57,6 +59,10 @@ Overall accuracy of the hybrid is 87.0%. The numbers worth discussing are below 
 ## Limits
 
 NSL-KDD is based on traffic simulated in 1998. It is useful for comparing methods, but a model trained on it should not guard a current network.
+
+## Tests
+
+![Test run of network-intrusion-ml, shortened](docs/tests.webp)
 
 ## Development
 
